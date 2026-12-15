@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-pod-node-port
+  labels:
+      project: movie
+      component: frontend
+      version: v1
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.26
+      ports:
+      - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+    name: frontend-np
+spec:
+  type: NodePort
+ # This service will go and find the pods with below selector labels
+  selector:
+    project: movie
+    component: frontend
+    version: v1
+ports:
+ - protocol: TCP
+   port: 80 #service port
+   targetPort: 80 # container port 
+   nodePort: 30007 # optional not provide k8s will assign random port range 30000 to 32767
+   
+ 

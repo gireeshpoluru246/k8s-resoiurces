@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: labels-demo
+  labels:
+     project: movie
+     enviornment: development
+     purpose: feature testing
+     team: movie 
+
+spec:
+  containers:
+    - name: nginxcon
+      image: nginx:1.26
+      ports:
+        - containerPort: 80

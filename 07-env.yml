@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: env-demo 
+  labels:
+    project: movie
+spec:
+  containers:
+    - name: nginxcon
+      image:  nginx:1.26
+      ports:
+      - containerPort: 80
+      env:
+       - name: project
+         value: movie
+       - name: enviornment
+         value: development
+       - name: purpose
+         value: testing
+
+

@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: frontend-rs
+spec:
+   # modify replicas according to your case
+  replicas: 3
+  selector:
+    matchLabels:
+     app: movie
+     component: frontend-service
+    # Pod definition template
+  template:
+    metadata:
+      labels:
+       app: movie
+       component: frontend-service
+    spec:
+      containers:
+        - name: php-redis
+          image: us-docker.pkg.dev/google-samples/containers/gke/gb-frontend
