@@ -5,7 +5,7 @@ metadata:
   labels:
      project: movie
      enviornment: development
-     purpose: feature testing
+     purpose: featur-testing
      team: movie 
 
   anntations:
