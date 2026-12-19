@@ -8,7 +8,7 @@ metadata:
      purpose: featur-testing
      team: movie 
 
-  anntations:
+  annotations:
     prometheus.io/scrape: "true"
     prometheus.io/port: "9090"
     git-commit: "a8f92b1c4d"
