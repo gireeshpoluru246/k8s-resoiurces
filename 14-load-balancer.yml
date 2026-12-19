@@ -24,10 +24,10 @@ spec:
     project: movie
     component: frontend
     version: v1
-ports:
- - protocol: TCP
-   port: 80 #service port
-   targetPort: 80 # container port 
-   nodePort: 30007 # optional not provide k8s will assign random port range 30000 to 32767
+  ports:
+  - protocol: TCP
+    port: 80 #service port
+    targetPort: 80 # container port 
+    nodePort: 30007 # optional not provide k8s will assign random port range 30000 to 32767
    
  
