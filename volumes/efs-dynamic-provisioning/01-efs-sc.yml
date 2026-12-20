@@ -5,6 +5,6 @@ metadata:
 provisioner: efs.csi.aws.com
 parameters:
   provisioningMode: efs-ap
-  fileSystemId: fs-0c7652fb364e86dc8 # file system id will change
+  fileSystemId: fs-05eaa4c603d8205f8 # file system id will change
   directoryPerms: "700"
   basePath: "/dynamic_provisioning"
