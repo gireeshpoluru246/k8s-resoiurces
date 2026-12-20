@@ -10,4 +10,4 @@ spec:
   csi:
     driver: ebs.csi.aws.com
     fsType: ext4
-    volumeHandle: vol-091abe7fc11f02de2 # This will be change ebs volume id 
+    volumeHandle: vol-07fc64b8c42f40ac7 # This will be change ebs volume id 
