@@ -27,7 +27,7 @@ kind: Service
 metadata:
   name: nginx-svc
 spec:
-  #clusterIP: None
+  clusterIP: None
   selector:
     app: nginx
     purpose: deployment
