@@ -25,9 +25,9 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: nginx
+  name: nginx-svc
 spec:
-  clusterIP: None
+  #clusterIP: None
   selector:
     app: nginx
     purpose: deployment
